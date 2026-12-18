@@ -39,7 +39,23 @@ I wanted space for the AI to contribute ideas. I also needed a shared plan that 
 | Dependency | What must happen before the next step? |
 | Summary owner | Who will combine the results? |
 
-For example, a tester's survey should produce a list of affected places and evidence. A developer can then use that list to define and verify the repair. The survey and the repair have different outputs, even when they belong to the same problem.
+## One screenshot, two different questions
+
+I reported a filter panel so narrow that it cut off the options. **Where else could someone run into this?**
+
+The AI design and engineering agents reproduced the clipping on two screens. On a third screen, the panel opened at a usable width. The same button label turned out to be a poor predictor of the bug.
+
+I wanted the team to be able to answer a second question after the repair. **How many of the affected screens now pass the same check?**
+
+| Planned handoff | What I would ask for |
+| :--- | :--- |
+| Tester surveys the screens | List each screen and window width. Mark clipping, no clipping, or untested. Attach evidence for each failure. |
+| Developer uses the list | Match each change to the affected screens and flag any still open. |
+| Tester checks the repair | Repeat the original steps at the same widths. Pair each result with its earlier observation. |
+
+We stopped the wider survey before we had a complete inventory. The two confirmed failures were a starting point. The total affected and the number fixed remained unknown.
+
+One code change might fix several screens. That's why I would use the same list for discovery and retesting. It gives the person who reported the bug a way to see exactly what improved and what still needs attention.
 
 ## What changed
 
