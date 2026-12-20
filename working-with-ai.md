@@ -42,6 +42,22 @@ Some of my clearest requirements came from using a workflow and noticing that it
 
 After a session, preserve the useful lesson: the question, the decision, the evidence, and any limit that still matters. Reusable knowledge should reduce repeated explanation and make future collaboration easier.
 
+## A handoff I can use after an interruption
+
+Imagine I pause an order approval check to finish an urgent weekly report. When I come back, the report is still the last thing in the chat. If I ask my AI partner to continue, which task will it pick?
+
+I wanted to show how we could pick up the right task. My AI partner helped turn that question into a demo with fictional orders. Here’s a simplified version of the note I’d leave on the **order approval** task.
+
+| What to keep | Example |
+| --- | --- |
+| Decision | Orders of 20 units or more need a manager’s approval. |
+| Evidence so far | An order for 19 went through directly. An order for 21 went to a manager. |
+| Next check | Try exactly 20. Record the actual status and compare it with the expected status, **Awaiting approval**. |
+
+The two completed checks would pass under either rule, *more than 20* or *20 or more*. At exactly 20, the two rules predict different outcomes.
+
+That’s what I want from a handoff. Someone picking up the work can see **why this particular check comes next**. The demo illustrates a manual handoff. It doesn’t establish whether AI can recover the right task on its own.
+
 ## What this means for a collaborator
 
 You can expect me to ask why, make assumptions discussable, care about the real experience, and connect tasks to outcomes. I welcome initiative and constructive disagreement when the direction stays visible.
