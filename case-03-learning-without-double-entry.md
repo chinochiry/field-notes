@@ -42,6 +42,22 @@ Display in the knowledge workspace
 
 **Useful access versus copying everything.** Existing local project folders could be linked and read in place. Recreating catalogs or copying every source file was not necessary for the experience I wanted.
 
+## What did “unavailable” mean?
+
+An early report marked some work histories as unavailable. I asked my AI partner to check the full inventory and make the histories readable by project. The engineering agent found the files on disk. The files were compressed, and the original check had missed that format.
+
+After adding support for the compressed format, the agent reported that the viewer could open every file in that inventory. Some individual entries were still too large to display.
+
+That distinction changed how I would write the acceptance check for a data import. I’d ask the team to reconcile three things.
+
+| Question | Evidence I’d ask for |
+| --- | --- |
+| Did we find the expected files? | Compare the source inventory with the files discovered. |
+| Could we read each file? | List unreadable files by format and reason. |
+| What reached the user? | Compare the source entry count with the totals shown in full, shortened, and skipped. |
+
+My takeaway was simple. A file can open successfully while the one entry a teammate needs is missing from the screen.
+
 ## Outcome and limits
 
 Technical work was reported to add a local watcher, parsing, duplicate protection, project mapping, and a readable history viewer. Later follow-up expanded source handling and grouped histories by project.
