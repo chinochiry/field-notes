@@ -36,9 +36,17 @@ The review needed to check more than whether the transition looked smoother:
 
 ## Outcome and limits
 
-The implementation and subsequent design review reported that the sampled desktop transitions no longer showed the intermediate blank state. Navigation checks were also reported as passing. Narrow-screen scroll behavior remained only partially verified.
+**What would a screenshot of the finished page miss?**
 
-This was a bounded result. I would not describe it as proof that every transition on every device was fixed.
+My AI engineering partner sampled the page during a tab switch. In the reported trace, the content area was empty at 226 ms and 306 ms. By 398 ms, the requested tab was visible. A check at that last moment alone would have missed the problem.
+
+| Reported check | What the reviewer saw |
+| --- | --- |
+| Engineering retest after the change | No blank content in 20 samples. The URL matched the active tab. Back and Forward worked. |
+| AI design review on desktop | Content stayed visible and the layout held steady across 90 samples. |
+| AI design review on a narrow screen | No blank content in 30 samples. Scroll behavior was only partially checked. |
+
+Each sample was a moment during navigation. A single tab switch can produce several samples. These counts cannot tell us how often a user would encounter the bug.
 
 ## What I learned
 
