@@ -29,6 +29,7 @@ These notes draw on real conversations and work on my personal knowledge workspa
 ## Methods I keep returning to
 
 - [Working with AI as a companion](working-with-ai.md): curiosity, constructive disagreement, visible decisions, and shared learning.
+- [Can this reply wait until after lunch?](when-to-send-a-reply.md) A way to separate an urgent answer from a decision that can wait.
 - A task starts with a problem and an expected outcome.
 - Assumptions remain visible until there is evidence to resolve them.
 - A finished action, a working product, and an accepted result are different things.
