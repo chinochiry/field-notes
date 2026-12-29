@@ -58,6 +58,21 @@ The two completed checks would pass under either rule, *more than 20* or *20 or 
 
 That’s what I want from a handoff. Someone picking up the work can see **why this particular check comes next**. The demo illustrates a manual handoff. It doesn’t establish whether AI can recover the right task on its own.
 
+## When should a reminder stay silent?
+
+Suppose we add a reminder to the same fictional order process. 24 hours after submission, the manager should get a nudge for any order still awaiting approval.
+
+**When does the system check whether the order still needs approval?** I’d ask my AI partner to help me test that timing with two 20-unit orders. I’d approve just one as the test manager and have the AI compare the notification logs and order histories side by side.
+
+| What happens | What I’d expect at 24 hours |
+| --- | --- |
+| One order is still waiting. | The manager gets one reminder. The status stays **Awaiting approval**. |
+| The manager approved the other order a minute earlier. | No reminder goes out. The approval stands. |
+
+The second order is the one I’d watch. A system could schedule both reminders when the orders arrive and never check again. Seeing the first reminder land on time would miss that bug.
+
+This is a test design. Both outcomes still need to be verified in a running system.
+
 ## What this means for a collaborator
 
 You can expect me to ask why, make assumptions discussable, care about the real experience, and connect tasks to outcomes. I welcome initiative and constructive disagreement when the direction stays visible.
