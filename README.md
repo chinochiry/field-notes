@@ -32,6 +32,7 @@ These notes draw on real conversations and work on my personal knowledge workspa
 - [Can this reply wait until after lunch?](when-to-send-a-reply.md) A way to separate an urgent answer from a decision that can wait.
 - A task starts with a problem and an expected outcome.
 - Assumptions remain visible until there is evidence to resolve them.
+- [The ticket is closed. Can the customer open the file?](closed-ticket.md) Three endings to test whether an AI summary separates a working fix from a happy customer.
 - [Done for whom?](done-for-whom.md) A report handoff and a test for what happens when an approved figure changes.
 
 ## A note about evidence
